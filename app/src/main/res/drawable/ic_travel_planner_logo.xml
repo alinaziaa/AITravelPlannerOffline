@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+
+    <!-- Rounded App Badge Background with Blue Gradient -->
+    <path android:pathData="M36,12 L124,12 A24,24 0 0,1 148,36 L148,124 A24,24 0 0,1 124,148 L36,148 A24,24 0 0,1 12,124 L12,36 A24,24 0 0,1 36,12 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="148"
+                android:endY="148"
+                android:startX="12"
+                android:startY="12"
+                android:type="linear">
+                <item
+                    android:color="#1E3A8A"
+                    android:offset="0.0" />
+                <item
+                    android:color="#2F6BFF"
+                    android:offset="0.55" />
+                <item
+                    android:color="#38BDF8"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Translucent Globe Circle -->
+    <path
+        android:fillColor="#2EFFFFFF"
+        android:pathData="M80,32 A48,48 0 1,1 79.99,32 Z" />
+
+    <!-- Globe Meridians & Equator -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M80,33 C62,50 62,110 80,127"
+        android:strokeColor="#66FFFFFF"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M80,33 C98,50 98,110 80,127"
+        android:strokeColor="#66FFFFFF"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M35,80 L125,80"
+        android:strokeColor="#55FFFFFF"
+        android:strokeWidth="2.4" />
+
+    <!-- Flight Trail Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,104 Q76,118 114,56"
+        android:strokeColor="#BFDBFE"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+
+    <!-- White Airplane -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M118,42 L94,66 L66,57 L60,63 L79,78 L66,91 L54,89 L50,94 L62,99 L67,111 L72,107 L70,95 L83,82 L98,101 L104,95 L95,67 Z" />
+
+    <!-- AI Gold Sparkles -->
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M48,38 L51.5,47.5 L61,51 L51.5,54.5 L48,64 L44.5,54.5 L35,51 L44.5,47.5 Z" />
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M112,104 L114,109 L119,111 L114,113 L112,118 L110,113 L105,111 L110,109 Z" />
+
+</vector>

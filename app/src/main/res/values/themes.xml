@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.AITravelPlannerOffline" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorOnPrimary">@color/travel_white</item>
+        <item name="colorPrimaryContainer">@color/primary_blue_light</item>
+        <item name="colorSecondary">@color/accent_teal</item>
+        <item name="android:windowBackground">@color/bg_screen</item>
+        <item name="android:statusBarColor">@color/bg_screen</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.AITravelPlannerOffline" parent="Base.Theme.AITravelPlannerOffline" />
+</resources>

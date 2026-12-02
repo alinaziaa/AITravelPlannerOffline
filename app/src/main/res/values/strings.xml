@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">AI Travel Planner</string>
+    <string name="tagline">Plan • Explore • Travel</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_trips">Trips</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_profile">Profile</string>
+    <string name="get_started">Get Started →</string>
+    <string name="next">Next →</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="settings_title">Settings</string>
+    <string name="offline_badge">Offline AI &amp; Firestore Sync Ready</string>
+</resources>

@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="120dp"
+    android:viewportWidth="240"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#EFF6FF"
+        android:pathData="M0,0 H240 V120 H0 Z" />
+    <path
+        android:fillColor="#DBEAFE"
+        android:pathData="M0,88 Q60,70 120,86 Q180,102 240,84 L240,120 L0,120 Z" />
+    <!-- Eiffel Tower silhouette -->
+    <path
+        android:fillColor="#2F6BFF"
+        android:pathData="M118,16 L122,16 L126,56 L138,88 L128,88 L124,74 L116,74 L112,88 L102,88 L114,56 Z" />
+    <path
+        android:fillColor="#1D4ED8"
+        android:pathData="M111,58 H129 V63 H111 Z" />
+    <!-- Sun / Cloud accents -->
+    <path
+        android:fillColor="#FDE68A"
+        android:pathData="M185,30 A12,12 0 1,1 184.99,30 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,42 A12,12 0 1,1 62,42 A10,10 0 1,1 74,50 L36,50 Z" />
+</vector>

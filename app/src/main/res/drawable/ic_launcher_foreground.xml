@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Safe-zone centered AI Travel Planner emblem -->
+    <group
+        android:scaleX="0.92"
+        android:scaleY="0.92"
+        android:translateX="4.32"
+        android:translateY="4.32">
+
+        <!-- Soft White Translucent Globe Disc -->
+        <path
+            android:fillColor="#2EFFFFFF"
+            android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z" />
+
+        <!-- Globe Longitude / Latitude Arcs -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M54,25 C43,35 43,73 54,83"
+            android:strokeColor="#66FFFFFF"
+            android:strokeWidth="1.8" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M54,25 C65,35 65,73 54,83"
+            android:strokeColor="#66FFFFFF"
+            android:strokeWidth="1.8" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M27,54 L81,54"
+            android:strokeColor="#55FFFFFF"
+            android:strokeWidth="1.6" />
+
+        <!-- Flight Orbit Curve -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M26,68 Q52,78 76,38"
+            android:strokeColor="#93C5FD"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.4" />
+
+        <!-- Crisp White Airplane Silhouette -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M78,31 L63,46 L46,40 L42,44 L54,53 L46,61 L39,60 L37,63 L44,66 L47,73 L50,71 L49,64 L57,56 L66,68 L70,64 L64,47 Z" />
+
+        <!-- AI Sparkle Star (Top-Left) -->
+        <path
+            android:fillColor="#FDE047"
+            android:pathData="M34,27 L36.2,32.8 L42,35 L36.2,37.2 L34,43 L31.8,37.2 L26,35 L31.8,32.8 Z" />
+
+        <!-- Small Secondary Sparkle -->
+        <path
+            android:fillColor="#FDE047"
+            android:pathData="M74,69 L75.2,72 L78,73.2 L75.2,74.4 L74,77.2 L72.8,74.4 L70,73.2 L72.8,72 Z" />
+
+    </group>
+</vector>

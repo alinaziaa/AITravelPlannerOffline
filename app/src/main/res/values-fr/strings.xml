@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Planificateur IA</string>
+    <string name="tagline">Planifier • Explorer • Voyager</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_trips">Voyages</string>
+    <string name="nav_map">Carte</string>
+    <string name="nav_profile">Profil</string>
+    <string name="get_started">Commencer →</string>
+    <string name="next">Suivant →</string>
+    <string name="sign_in">Connexion</string>
+    <string name="sign_up">S\'inscrire</string>
+    <string name="settings_title">Paramètres</string>
+    <string name="offline_badge">IA hors ligne &amp; Firestore prêt</string>
+</resources>

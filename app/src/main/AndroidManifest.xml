@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Optional for Firebase cloud sync when online; all app features run 100% offline -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".TravelPlannerApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AITravelPlannerOffline">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".OnboardingActivity" android:exported="false" />
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".SignupActivity" android:exported="false" />
+        <activity android:name=".ForgotPasswordActivity" android:exported="false" />
+        <activity android:name=".OtpVerificationActivity" android:exported="false" />
+        <activity android:name=".DashboardActivity" android:exported="false" />
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".ItineraryResultActivity" android:exported="false" />
+        <activity android:name=".SavedTripsActivity" android:exported="false" />
+        <activity android:name=".TripManageActivity" android:exported="false" />
+        <activity android:name=".EditTripActivity" android:exported="false" />
+        <activity android:name=".DeleteTripActivity" android:exported="false" />
+        <activity android:name=".ExploreActivity" android:exported="false" />
+        <activity android:name=".DestinationDetailsActivity" android:exported="false" />
+        <activity android:name=".MapViewActivity" android:exported="false" />
+        <activity android:name=".HotelsActivity" android:exported="false" />
+        <activity android:name=".FlightsActivity" android:exported="false" />
+        <activity android:name=".MyBookingsActivity" android:exported="false" />
+        <activity android:name=".TripDetailsActivity" android:exported="false" />
+        <activity android:name=".BudgetTrackerActivity" android:exported="false" />
+        <activity android:name=".AddExpenseActivity" android:exported="false" />
+        <activity android:name=".PackingListActivity" android:exported="false" />
+        <activity android:name=".TravelJournalActivity" android:exported="false" />
+        <activity android:name=".AddJournalEntryActivity" android:exported="false" />
+        <activity android:name=".ProfileActivity" android:exported="false" />
+        <activity android:name=".SavedPlacesActivity" android:exported="false" />
+        <activity android:name=".SettingsActivity" android:exported="false" />
+        <activity android:name=".NotificationsActivity" android:exported="false" />
+        <activity android:name=".LanguageActivity" android:exported="false" />
+        <activity android:name=".HelpSupportActivity" android:exported="false" />
+        <activity android:name=".AboutUsActivity" android:exported="false" />
+        <activity android:name=".ShareAppActivity" android:exported="false" />
+        <activity android:name=".ThankYouActivity" android:exported="false" />
+
+    </application>
+
+</manifest>
